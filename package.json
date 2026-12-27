@@ -1,0 +1,46 @@
+{
+  "name": "pi-btw-auto",
+  "version": "0.1.0",
+  "description": "/btw side questions for pi that pick their own mode: a cheap no-tools answer, a read-only investigation with tools, or a continuous teaching thread. Answers are kept and can be quoted back with #N.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "btw",
+    "side-question",
+    "teaching",
+    "subagent"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/btw/index.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "docs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules --experimental-transform-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test --test-timeout=180000 test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.5.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzhan111/pi-btw-auto.git"
+  }
+}
