@@ -28,7 +28,7 @@ Force a mode with `/btw mode=knowledge …` (or `investigation`, `continuous`).
 ## Install
 
 ```bash
-pi install npm:pi-btw-auto
+pi install git:github.com/zzhan111/pi-btw-auto
 ```
 
 Then `/reload`.

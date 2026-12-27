@@ -28,7 +28,7 @@
 ## 安装
 
 ```bash
-pi install npm:pi-btw-auto
+pi install git:github.com/zzhan111/pi-btw-auto
 ```
 
 然后 `/reload`。
